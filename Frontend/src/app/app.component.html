@@ -1,0 +1,14 @@
+<h1>Gestor de Campañas de D&D</h1>
+
+<h2>Mi Bestiario / Panteón</h2>
+@for (pj of personajes; track pj.id) {
+  <div style="border: 1px solid rgb(226, 186, 186); padding: 10px; margin-bottom: 10px; border-radius: 5px;">
+    <h3>{{ pj.nombre }} (Nivel {{ pj.nivel }})</h3>
+    <p><strong>Raza/Clase:</strong> {{ pj.raza }} {{ pj.clase }}</p>
+    <p><strong>PV:</strong> {{ pj.puntosDeGolpeMaximos }} | <strong>CA:</strong> {{ pj.claseArmadura }}</p>
+  </div>
+} @empty {
+  <p>Cargando personajes o no hay ninguno disponible...</p>
+}
+
+<router-outlet></router-outlet>

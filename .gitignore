@@ -1,0 +1,23 @@
+# =========================
+# .NET (Backend)
+# =========================
+[Bb]in/
+[Oo]bj/
+appsettings.Development.json
+*.user
+*.suo
+
+# =========================
+# Angular (Frontend)
+# =========================
+node_modules/
+dist/
+.angular/
+coverage/
+
+# =========================
+# SO y Editores
+# =========================
+.vscode/
+.idea/
+.DS_Store
