@@ -19,11 +19,9 @@ export class AppComponent implements OnInit {
 
 
 ngOnInit(): void {
-    console.log("1. El componente se ha cargado. Llamando al servicio...");
 
     this.personajeService.getPersonajes().subscribe({
       next: (datos) => {
-        console.log("2. ¡Datos recibidos del servidor!", datos);
         this.personajes = datos;
         this.cdr.detectChanges();
       },
